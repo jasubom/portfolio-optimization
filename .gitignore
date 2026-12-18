@@ -1,0 +1,8 @@
+__pycache__/
+.ipynb_checkpoints/
+.venv/
+.env
+*.xlsx
+*.xlsm
+*.csv.private
+data/private/
